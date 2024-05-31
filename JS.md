@@ -39,6 +39,6 @@ new CalltouchFormSubmitter( {siteID: *ID*, modId: *ID*. debug: false} );
 ```
 
 ## Атрибуты
-**`data-calltouch-restapi-form`** - Навешивает на форму отслеживание события `submit`. Предполагается, что данные формы отправляются вне calltouch асинхронным запросом, поэтому для события выполняется метод `preventDefault()`.<br><br>
+**`data-calltouch-restapi-form`** - Навешивает на форму отслеживание события `submit`. Предполагается, что данные формы отправляются вне calltouch асинхронным запросом, поэтому для события выполняется метод `preventDefault()`.<br>
 
 **`data-calltouch-submit="true"`** - Стандартная отправка формы после передачи данных. Иногда это бывает нужно.
