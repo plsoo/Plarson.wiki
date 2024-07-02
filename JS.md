@@ -5,7 +5,7 @@
 
 ## Инициализация
 ```javascript
-new CalltouchFormSubmitter( {siteID: *ID*, modId: *ID*. debug: false} );
+new CalltouchFormSubmitter( {siteID: *ID*, modId: *ID*, debug: false} );
 ```
 
 **`siteId`** - ID сайта внутри ЛК Calltouch.<br>
