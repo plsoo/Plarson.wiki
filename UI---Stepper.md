@@ -28,7 +28,8 @@
   <div class="btn btn-stepper-decrease">-</div>
   <input type="number" value="1" min="1" max="10">
   <div class="btn btn-stepper-increase">+</div>
-</div>```
+</div>
+```
 
 ### Объяснение структуры
 
@@ -54,7 +55,8 @@ const stepper = new Stepper(stepperNode, {
       console.log('Новое значение:', value);
     }
    }
-});```
+});
+```
 
 ---
 
@@ -125,7 +127,8 @@ const stepper = new Stepper(stepperNode, {
 
 .stepper .btn:hover {
   background: #e0e0e0;
-}```
+}
+```
 
 ---
 
