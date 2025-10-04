@@ -23,7 +23,12 @@
 
 ## Пример HTML-разметки
 
-`<div class="stepper">   <div class="btn btn-stepper-decrease">-</div>   <input type="number" value="1" min="1" max="10">   <div class="btn btn-stepper-increase">+</div> </div>`
+```HTML
+<div class="stepper">
+  <div class="btn btn-stepper-decrease">-</div>
+  <input type="number" value="1" min="1" max="10">
+  <div class="btn btn-stepper-increase">+</div>
+</div>```
 
 ### Объяснение структуры
 
@@ -40,7 +45,16 @@
 
 ## Пример инициализации
 
-`const stepperNode = document.querySelector('.stepper');  const stepper = new Stepper(stepperNode, {   debounce: 200,   callbacks: {     onChange: (value) => {       console.log('Новое значение:', value);     }   } });`
+```JS
+const stepperNode = document.querySelector('.stepper');
+const stepper = new Stepper(stepperNode, {
+  debounce: 200,
+  callbacks: {
+    onChange: (value) => {
+      console.log('Новое значение:', value);
+    }
+   }
+});```
 
 ---
 
@@ -85,7 +99,33 @@
 
 ## Минимальный пример CSS
 
-`.stepper {   display: inline-flex;   align-items: center;   border: 1px solid #ccc;   border-radius: 6px;   overflow: hidden;   width: max-content; }  .stepper input {   width: 50px;   text-align: center;   border: none;   outline: none; }  .stepper .btn {   padding: 6px 12px;   cursor: pointer;   user-select: none;   background: #f5f5f5; }  .stepper .btn:hover {   background: #e0e0e0; }`
+```CSS
+.stepper {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  overflow: hidden;
+  width: max-content;
+}  
+
+.stepper input {
+  width: 50px;
+  text-align: center;
+  border: none;
+  outline: none;
+}
+
+.stepper .btn {
+  padding: 6px 12px;
+  cursor: pointer;
+  user-select: none;
+  background: #f5f5f5;
+}
+
+.stepper .btn:hover {
+  background: #e0e0e0;
+}```
 
 ---
 
